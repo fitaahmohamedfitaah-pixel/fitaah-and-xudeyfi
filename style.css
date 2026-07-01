@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   
+}
+body{
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    flex-wrap: wrap;
+}
+nav{
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+nav img{
+    border-radius: 8px;
+    transition: transform 0.3;
+}
+nav img:hover{
+    transform: scale(1.05);
+}
+nav div:last-child a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    padding: 8px 15px;
+    border-radius: 4px ;
+}
+nav div:last-child a:hover{
+    background-color: #ff3838;
+    color: #fff;
+}
+main , section, form{
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+h1,h2,h3{
+    color: #111;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+h1{
+    text-align: center;
+    border-bottom: 3px solid #ff3838;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    letter-spacing: 1.5px;
+}
+p{
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #555;
+}
+ul{
+    list-style: none;
+    margin-bottom: 20px ;
+    padding-left: 10px;
+}
+ul li{
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+main div:has(img){
+    display: inline-block;
+    margin: 10px;
+    background-color: #fdfdfd;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eef0f2;
+    text-align: center;
+    /* transition: transform 0.3s, box-shadow 0.3; */
+}
+main div:has(img):hover{
+    /* transform: translateY(-5px); */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+main div img{
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+main div p:last-of-type{
+    font-weight: bold;
+    color: #ff3838;
+    font-size: 18px;
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 16px;
+    text-align: center;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+th,td{
+    padding: 12px 15px;
+}
+th{
+    background-color: #111;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+tr{
+    border-bottom: 1px solid #dddddd;
+}
+tr:nth-of-type(even){
+    background-color: #f3f3f3;
+}
+tr:last-of-type{
+    border-bottom: 2px solid #ff3838;
+}
+fieldset{
+    border: 2px solid #eef0f2;
+    border-radius: 10px;
+    padding: 30px;
+}
+legend{
+    padding: 0 15px;
+    font-weight: bold;
+    color: #ff3838;
+    font-size: 18px;
+}
+label{
+    font-weight: 600px;
+    font-size: 14px;
+    color: #444;
+}
+input[type="text"], input[type="email"], input[type="tel"]{
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+input:focus{
+    border-color: #ff3838;
+    outline: none;
+}
+button{
+    background-color: #ff3838;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+button:hover{
+    background-color: #d62525;
+}
+hr{
+    border: 0;
+    height: 1px;
+    background-color: #ddd;
+    margin-top: 50px;
+}
+footer{
+    background-color: #111;
+    color: #bbb;
+    padding: 40px 50px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+footer div{
+    flex: 1;
+    min-height: 200px;
+    margin-bottom: 20px;
+    padding: 0 10px;
+    cursor: pointer;
+}
+footer h1,footer h3{
+    color: #fff;
+    margin-bottom: 15px;
+}
+footer h1{
+    border-bottom: none;
+    padding: 0;
+    font-size: 24px;
+    text-align: center;
+}
+footer a{
+    color: #bbb;
+    text-decoration: none;
+}
+footer a:hover{
+    color: #ff3838;
+}
+footer ul{
+    list-style: none;
+    padding: 0;
+}
+footer ul li{
+    border: none;
+    padding: 5px 0;
+}
+footer div:last-child{
+    width: 100%;
+    flex: none;
+    text-align: center;
+    border-top: 1px solid #222;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 13px;
+}
